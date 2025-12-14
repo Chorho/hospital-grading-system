@@ -1,0 +1,21 @@
+{
+  "name": "hospital-grading-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "serve": "vue-cli-service serve --port 827",
+    "build": "vue-cli-service build"
+  },
+  "dependencies": {
+    "axios": "^1.5.0",
+    "bootstrap": "^5.3.0",
+    "echarts": "^5.6.0",
+    "html2pdf.js": "^0.10.3",
+    "vue": "^3.3.0",
+    "vue-echarts": "^6.7.3",
+    "vue-router": "^4.2.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vue/cli-service": "^5.0.0"
+  }
+}
